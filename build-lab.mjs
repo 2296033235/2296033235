@@ -379,72 +379,111 @@ for (const [season,colors] of Object.entries(seasons)) {
  group(158,52,'flick');box(0,0,3,1,phosphor);box(24,4,2,1,'dbff8b');end()
  box(165,60,23,5,'3d6146');box(170,61,12,2,ink);box(184,61,2,1,phosphor)
  rect(149,62,18,3,'597a48');for(let i=0;i<6;i++)box(150+3*i,62,2,1,'a7c669')
- // Researcher, with the same silhouette and scarf as the explorer below
- const p={k:ink,h:'1b2032',j:'38374c',v:'514652',s:'ffbb6c',l:'ffdf8b',e:'cf703f',w:'fff2c1',g:'447543',u:'75993e',m:'193e32',a:'f17d11',o:amber,b:rust,t:'204149'}
- group(118,31,'breath')
- sprite(0,0,`
- .........kkk.....kk
- .......kkjjhkkkkkhk
- .....kkjvjjjhhhkhhkk
- ...kkjjjhhhhhhhhhhhjkk
- ..kjjjhhhhhhhhhhhhhhjjk
- .kjjhhhhhhhhhhhhhhhhhhhk
- .kjhhhhhhhhhhhhhkhhhhhjjk
- kkhhhhhhhhhhhhhhkshhkhhhkk
- khhhhhhhhhhhkhhksskhhkhhjk
- khhhhhhhhhhhkhkslllkkslhk
- .khhhhhhhhhkkhkslllllllk
- kkhhhhhhhhsskkkkkkkkkkkkk
- .khhhhhhhseleskllkwwllwkk
- .kkhhhhhhksseskslklwllwklk
- ..kkhhhhhksseeksllkllllkllk
- ...khhhhhhkkkessllkkkkklllk
- ..kkhhhhhhhkkkesssslllllkk
- ....kkhhhhkkkessssllllllk
- ......kkkkkkkkeeesssssllk
- ......kaaaaaaaaaaakkkkkk
- ....kkaaooooooooooaaak
- ....kaaaaaaaaaaaoooooak
- .....kbbbbbaaaaaaaaaak
- ......kkkkkkkkkkkkkkk`,p)
- group(21,12,'blink');box(0,0,1,3,ink);end()
- end()
+ const p={k:ink,h:'191c2e',j:'313047',v:'544956',y:'ffd465',r:'9e3619',s:'ffbb6c',l:'ffdf8b',e:'cf703f',w:'fff2c1',g:'365d2e',u:'70933a',m:'152f24',a:'ff8018',o:'ffb325',b:'c54613',t:'25452b'}
  sprite(122,54,`
  ....kkkkkkkkkkkk
- ..kkguggggggggggkk
- .kgugggggmmmgggggtk
- kgugggggmmggggggggk
- kggggggmmgggggggggk
- kgggggggmgggggmmgkk
- kmgggggggmmgggggggk
- kmggggggggmgggggggk
- kmggggggggmmggggggk
- kmmgggggggmmggggggk
- kmmgggggggmmggggggk
- kmmgggggggmmggggggk
- kmmgggggggmmggggggk
- kmmgggggggmmggggggk
- kmmgggggggmmggggggk
+ ..kkguuugggmmmggkk
+ .kyugggggggggtttgtk
+ kuggggtttggggkkaggtk
+ kgggttmmttgggkkaggk
+ kgttmgugggtttkkoggk
+ ktmmgggttgtmtkkaggk
+ kmmgggtttggmtkkkkgk
+ kmmggggttggmtkkkkgk
+ kmmggggttggmtkkkkgk
+ kmmggggttggmtkkkkgk
+ kmmggggttggmtkkkkgk
+ kmmggggttggmtkkkkgk
+ kmmggggttggmtkkkkgk
+ kmmggggttggmtkkkkgk
  kmmmmmmmmmmmmmmmmmk
  kkkkkkkkkkkkkkkkkkk`,p)
+ box(123,51,15,6,p.g)
+ box(134,51,5,6,p.k)
+ group(118,31,'breath')
+ box(13,16,8,6,p.k);box(15,17,5,4,p.e);box(18,18,2,3,p.s)
+ sprite(-3,-6,`
+ ...............yyyyyk
+ ..............ykhhjyyk
+ .................kkhjy
+ ..................khhy
+ ...........yyyyy..khkk
+ .........yykjjjhkkhkyyy...y
+ ....y..yyhjvvjjjhjhhhjhyyy
+ ....kyyhjjjhhhjhhhkhhjhhkyy
+ .....khjhhhhjjjhhkhkhhhkk
+ ....kkhhhkhjvjhkhhjhkhhhyy
+ ....yhjkkjjjhhkhhhhjhkhhhky
+ ....ykkhhjhhhkhhhkhhhhhhhhhyk
+ ....yhjhkhhhhhhhhhhkhhhhhjjk
+ .....khjhhkhhhhhhhhkshhkhhhkk
+ ....khhjhhhhhhhkhhksskhhkhhjk
+ ...yhjhhjhhhhhhkhkslllkkslhk
+ yyyhhjjhhhhhhhkkhkslllllllk
+ ..kkjhkhhhhhhsskkkkkkkkkkkkk
+ .....khjhhhhseleskllkwwllwkk
+ ....khjhhhhhksseskslklwllwklk
+ ...ykhkhhhhhksseeksllkllllkllk
+ ..ykhhhjhhhhhkkkessllkkkkklllk
+ yykhhhjkhhhhhhkkkesssslllllkk
+ ....kkhhkhhhhkkkessssllllllk
+ ......kkkkkkkkkkeeesssssllk`,p)
+ sprite(-2,17,`
+ ........kkk
+ .....kyyookkkkk
+ ...kyoaaabbbbaak
+ ..kyobbaaaaaaooaaak...kk
+ .kyarkkkbbbaaaaaooaakkook
+ .koakggggkkbbaaaaaooooaak
+ kyarugggggggkkkkbbbaaabk
+ kakkgggggggggggkkkbbrrk
+ .kk...............kkkkk`,p)
+ group(21,12,'blink');box(0,0,1,3,ink);end()
+ end()
  rect(132,71,18,6,'233849');rect(145,76,7,11,'183446');box(147,85,10,4,ink);box(149,85,7,1,'754028')
  group(133,57,'type')
  sprite(0,0,`
  ...kkkkk
- .kkuggggk
- kgggggggk
- kggggggggk......kkkk
- kgggggggggk....kllllkk
- .kkgggggggkkkkksslllllk
- ..kmgggggggggggkesssssk
- ..kmmggggggggggkkkkkkk
+ .kkuguugk
+ kuggggggk
+ kgggggtggk......kkkk
+ kggggtttggk....kllllkk
+ .kkgttggggkkkktsslllllk
+ ..kmtggggggtgtgkesssssk
+ ..kmmtttttttmtmkkkkkkk
  ...kmmmmmmmmmmk
  ....kkkkkkkkkk`,p)
  end()
- // wooden chair
- rect(119,58,16,19,oak);box(119,58,16,2,'db792a');box(119,60,2,16,rust)
- for(let i=0;i<3;i++){box(122+i*4,62,2,13,ink);box(124+i*4,62,1,13,'dd7728')}
- rect(119,77,26,4,oak);box(119,77,25,1,rust);box(121,82,3,8,oak);box(139,82,3,8,oak)
+ sprite(116,55,`
+ ...kkkkkkkkkkkkkk
+ .kkyyyyyyyyyyyyyykk
+ kyoaaaaaaaaooooobbbk
+ kokkkkkkkkkkkkkkkbak
+ kokvjhhhhhhhhhhhjkbk
+ kokjjhhhhhhhhhhjjkak
+ kajjhhhhhhhhhhhhhkak
+ kajhhhhhhhhhhhhhhkak
+ kajhhhhhhhhhhhhhhkak
+ kbkhhhhhhhhhhhhhhkak
+ kbkhhhhhhhhhhhhhhkak
+ kbkhhhhhhhhhhhhhhkak
+ kbkhhhhhhhhhhhhhhkak
+ kbkhhhhhhhhhhhhhhkak
+ kbkhhhhhhhhhhhhhhkak
+ kbkhhhhhhhhhhhhhhkak
+ kbkhhhhhhhhhhhhhhkak
+ kbkhhhhhhhhhhhhhhkak
+ .kbkhhhhhhhhhhhkkak
+ .kbkkkkkkkkkkkkkkbk
+ ..kbrrrrrrrrrrrrbk
+ ...kkkkkkkkkkkkkk`,{...p,o:'c47639',a:'984623',b:'653024',y:'ed9a44'})
+ box(119,70,14,2,'131522');box(121,69,11,1,'131522')
+ box(119,72,15,1,'542f24');box(120,72,8,1,'9b532f')
+ rect(120,76,24,4,'292638')
+ box(121,76,22,1,'634035');box(120,79,24,1,'733720')
+ rect(130,81,4,5,'393547');box(131,81,1,4,'736064')
+ box(125,86,14,2,'3b3643');box(122,87,5,2,'58372d');box(137,87,5,2,'58372d')
+ box(123,88,3,2,'252430');box(139,88,3,2,'252430')
  // curled tabby
  const cat={k:ink,o:'f58d22',c:'e47312',d:'a94317',l:'ffb73a',w:'ffe4a4',r:'d65731'}
  box(201,62,24,3,'b45619')
