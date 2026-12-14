@@ -79,6 +79,14 @@ for (const [season,colors] of Object.entries(seasons)) {
  @keyframes scan{to{transform:translateY(15px)}}
  .spider{animation:tap 9s steps(1) infinite}
  @keyframes tap{23%,72%{transform:translateY(-1px)}27%,74%{transform:none}}
+ .pulse{animation:pulse 4s steps(1) infinite}
+ @keyframes pulse{0%,100%{opacity:1}50%{opacity:.7}}
+ .led{animation:led 2.2s steps(1) infinite}
+ @keyframes led{0%,100%{opacity:1}22%,44%{opacity:.2}66%{opacity:.85}}
+ .spin{animation:spin .6s steps(1) infinite}
+ @keyframes spin{0%{transform:rotate(0deg)}50%{transform:rotate(45deg)}}
+ .cursor{animation:cursor 1.1s steps(1) infinite}
+ @keyframes cursor{0%,100%{opacity:1}55%{opacity:0}}
  @media(prefers-reduced-motion:reduce){*{animation:none!important}.drop{transform:translateY(var(--still))}}
  `
  add(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 90" width="1120" height="360" shape-rendering="crispEdges" role="img" aria-label="mason's Mystery Lab — ${season}"><defs><clipPath id="glass"><path d="M142 3h138v57H142z"/></clipPath></defs><style>${anim}</style>`)
@@ -144,37 +152,87 @@ for (const [season,colors] of Object.entries(seasons)) {
  rect(137,0,6,65,oak);box(137,0,1,65,rust)
  line(143,16,157,2,ink,4);line(143,15,155,3,oak,3);line(143,16,156,3,rust)
  rect(61,7,68,36,'49221f',wood);box(62,8,66,34,'914823');box(62,8,66,1,'bf632a')
- function photo(x,y,w,h,kind){
-   rect(x,y,w,h,'efb96b',wood);box(x+1,y+1,w-2,h-3,kind===0?'21404a':'232431')
-   let a=x+Math.floor(w/2),b=y+h-3
-   if(!kind){
-    for(let i=0;i<7;i++)box(a-5+i,b-i,12-i*1.6|0,1,i>=4?cream:'49837c')
-    box(a+3,y+3,2,2,gold)
-   }else{
-    box(a-3,b-7,6,8,ink);box(a-3,b-9,1,2,ink);box(a+2,b-9,1,2,ink)
-    box(a-2,b-5,1,1,gold);box(a+1,b-5,1,1,gold)
-   }
- }
- photo(65,11,16,14,0);photo(109,10,16,16,1);photo(86,28,16,13,0)
- for(let [x,y] of [[91,9],[68,29],[109,30],[84,17]]){
-  rect(x,y,10,8,gold,oak);box(x+2,y+2,6,1,rust);box(x+2,y+4,4,1,rust)
- }
- for(let [x,y,u,v] of [[78,15,96,29],[96,29,111,17],[111,17,76,16],[76,16,72,31],[96,29,114,33],[96,29,94,11]]){
-  line(x,y,u,v,'b3211e');box(u-1,v-1,3,3,'9a1c19');box(u-1,v-1,1,1,'ff7145')
- }
+ // Dev board: a git graph in string, sticky notes and a GPT poster
+ function commit(x,y,c){box(x-1,y-1,4,4,ink);box(x,y,2,2,c)}
+ line(66,27,101,27,'c7332a')
+ line(77,26,81,20,'49c9a6');line(81,20,94,20,'49c9a6');line(94,20,98,26,'49c9a6')
+ for(const x of [67,75,83,91,99])commit(x,26,gold)
+ for(const x of [82,91])commit(x,19,cream)
+ rect(65,10,14,9,'ffe07a',oak)
+ sprite(67,12,`
+ ..k..k..k
+ .k...k...k
+ k...k.....k
+ .k...k...k
+ ..k..k..k`,{k:ink})
+ rect(66,33,16,8,'ffe07a',oak)
+ for(let i=0;i<3;i++){box(68,34+i*2,2,2,ink);box(71,34+i*2,[8,6,9][i],1,rust)}
+ rect(109,31,8,8,'b6e3a0',oak)
+ sprite(111,33,`
+ ....g
+ ...g.
+ g.g..
+ .g...`,{g:'2f7d4f'})
+ rect(89,33,8,8,'ffb3c1',oak)
+ sprite(91,35,`
+ .k.k.
+ ..k..
+ kbbbk
+ .kbk.
+ k...k`,{k:ink,b:'c0392b'})
+ rect(107,9,19,19,'efb96b',wood);box(108,10,17,17,night)
+ group(108,10,'pulse')
+ sprite(0,0,`
+ ......####.......
+ .....######......
+ ....##...######..
+ ...##..###....##.
+ ..###.##...#...#.
+ .#..#.#..#####.#.
+ ##.##.####...###.
+ ##.##.##..##..##.
+ ##..#.#....###.##
+ .#...##...#..#..#
+ .###..##.##..#..#
+ .#####.##....#..#
+ .##..###..#..#.##
+ ..#......##..###.
+ ..###..##...##...
+ ....####...##....
+ .......#####.....`,{'#':'7df0b8'})
+ end()
  // Shelves
  rect(0,3,24,62,'21181e');box(22,2,3,65,oak);box(22,2,1,65,rust)
  let books=['bc4922','26706a','db882e','5b873c','763520','b76a39','325052']
  seed=920
  for(let y of [18,36,54]){
    let x=0
-   for(let i=0;i<5;i++){
+   for(let i=0;i<(y===18?5:y===36?2:0);i++){
     x++;let h=7+rand(7),w=3+rand(2)
     box(x,y-h,w,h,books[rand(7)]);box(x,y-h+2,w,1,gold,.65);box(x,y-2,w,1,ink,.42)
     x+=w
    }
    box(0,y,22,3,oak);box(0,y,23,1,'c26128');box(0,y+3,22,2,ink)
  }
+ // rubber duck for talking to
+ sprite(11,26,`
+ ..kkkk....
+ .kyyyykk..
+ kyyyyyyokk
+ kyyykkyyok
+ kyyyyyykk.
+ .kyyyk....
+ .kyyyyykk.
+ kyyyyyyyyk
+ kyyyyyyyyk
+ .kkkkkkkk.`,{k:ink,y:'ffd23f',o:'f08a24'})
+ // home server with blinking drives
+ rect(2,42,19,11,'2a3038')
+ box(3,43,17,1,'48525c')
+ for(let i=0;i<3;i++){box(4,45+i*3,13,2,'151a20');box(5,45+i*3,9,1,'3b4650')}
+ group(18,45,'led');box(0,0,2,2,'7df0b8');end()
+ group(18,48,'led','animation-delay:-1.1s');box(0,0,2,2,amber);end()
+ box(18,51,2,2,'7df0b8')
  // trailing plant
  for(let [x,h] of [[21,8],[27,13],[34,8],[41,16],[54,8]]){
   box(x,0,1,h,'4c7229')
@@ -191,6 +249,13 @@ for (const [season,colors] of Object.entries(seasons)) {
  for(let x of [158,176,200,239,264]){box(x,72,5,17,wood);box(x,73,2,14,oak)}
  for(let x of [163,244]){rect(x,74,17,6,oak);rect(x,82,17,6,wood);box(x+6,75,6,2,ink);box(x+6,83,6,2,ink)}
  box(202,76,37,2,oak);box(202,78,37,2,wood)
+ // PC tower with a spinning fan
+ rect(183,73,15,16,'232a33')
+ box(184,74,13,1,'3d4854')
+ box(184,76,13,12,'161c24')
+ group(190.5,82,'spin');box(-1,-4,2,8,'7df0b8');box(-4,-1,8,2,'7df0b8');end()
+ box(190,81,1,2,ink)
+ group(185,74,'led');box(0,0,2,1,amber);end()
  // Nameplate
  box(4,74,113,15,night)
  text(7,77,"MASON'S MYSTERY LAB",gold)
@@ -273,14 +338,12 @@ for (const [season,colors] of Object.entries(seasons)) {
  rect(108,55,6,7,gold);box(109,56,4,4,oak)
  rect(96,52,13,13,gold);box(97,53,2,10,cream);box(96,52,13,1,cream);box(98,54,9,1,wood)
  sprite(99,56,`
- ...p
- ..ppp
- .ppppp
- ..ppp
- .ppppp
- ppppppp
- ...p
- ...p`,{p:'16403c'})
+ ..p
+ .p.
+ p..
+ .p.
+ ..p`,{p:'16403c'})
+ box(103,60,4,1,'16403c')
  for(let i=0;i<3;i++){
   group(101+i,50,'vapor','animation-delay:-'+i*1.2+'s')
   box(0,0,2,2,cream,.8);box(1,-1,2,1,cream,.6);end()
@@ -309,9 +372,9 @@ for (const [season,colors] of Object.entries(seasons)) {
  rect(157,38,27,17,'10272b')
  let phosphor='88ed55'
  for(let i=0;i<6;i++)box(158+i%2,39+i*2,3+rand(6),1,i===0?phosphor:'56b93d')
- for(let i=0;i<5;i++)box(168+i,51-i,9-i*2,1,'3a9b49')
- for(let i=0;i<8;i++)box(168+i,52-i,15-i*2,1,'64ce49')
- line(176,45,182,51,phosphor);box(172,40,8,1,'328745')
+ for(const [x,y,w] of [[170,39,7],[170,41,11],[172,43,6],[172,45,9],[172,47,5],[174,49,8],[170,51,4]])box(x,y,w,1,'3a9b49')
+ box(172,45,6,1,'56b93d');box(174,49,5,1,'56b93d')
+ group(175,51,'cursor');box(0,0,2,2,phosphor);end()
  group(158,39,'scan');box(0,0,25,1,phosphor,.18);end()
  group(158,52,'flick');box(0,0,3,1,phosphor);box(24,4,2,1,'dbff8b');end()
  box(165,60,23,5,'3d6146');box(170,61,12,2,ink);box(184,61,2,1,phosphor)
