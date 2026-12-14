@@ -1,0 +1,30 @@
+name: Refresh seasonal profile
+on:
+  schedule:
+    - cron: '23 17 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: seasonal-profile
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main' && github.repository == '2296033235/2296033235'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild seasonal maps and update the current season
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node refresh-calendar.mjs
+      - name: Publish changes
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- README.md {spring,summer,autumn,winter}.{md,svg}
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh the seasonal lab and contribution maps"
+            git push origin HEAD:main
+          fi
