@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="324" viewBox="0 0 1120 324" role="img" aria-label="Exploration map, 231 contributions on 37 days">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="324" viewBox="0 0 1120 324" role="img" aria-label="Exploration map, 236 contributions on 37 days">
 <defs><radialGradient id="light"><stop stop-color="#ffac24" stop-opacity=".6"/><stop offset="1" stop-color="#ff9322" stop-opacity="0"/></radialGradient>
 <path id="fir" d="M0 0h4v6h4v6h4v4H8v4h6v5h4v5h-32v-5h4v-5h6v-4h-4v-4h4V6h4Z"/>
 <g id="blossom">
@@ -61,19 +61,19 @@
 <clipPath id="tile21"><path class="surface" style="--lag:-44.16022s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
 <clipPath id="tile22"><path class="surface" style="--lag:-43.87299s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
 <clipPath id="tile23"><path class="surface" style="--lag:-43.77933s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
-<clipPath id="tile24"><path class="surface" style="--lag:-44.05388s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
-<clipPath id="tile25"><path class="surface" style="--lag:-43.97132s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
-<clipPath id="tile26"><path class="surface" style="--lag:-43.87020s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
-<clipPath id="tile27"><path class="surface" style="--lag:-43.84235s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
-<clipPath id="tile28"><path class="surface" style="--lag:-43.83371s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
-<clipPath id="tile29"><path class="surface" style="--lag:-43.65038s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
-<clipPath id="tile30"><path class="surface" style="--lag:-43.94324s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
-<clipPath id="tile31"><path class="surface" style="--lag:-43.83632s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
-<clipPath id="tile32"><path class="surface" style="--lag:-43.79447s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
-<clipPath id="tile33"><path class="surface" style="--lag:-43.79151s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
-<clipPath id="tile34"><path class="surface" style="--lag:-43.57389s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
-<clipPath id="tile35"><path class="surface" style="--lag:-43.80504s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
-<clipPath id="tile36"><path class="surface" style="--lag:-43.74814s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
+<clipPath id="tile24"><path class="surface" style="--lag:-43.97132s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
+<clipPath id="tile25"><path class="surface" style="--lag:-43.87020s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
+<clipPath id="tile26"><path class="surface" style="--lag:-43.84235s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
+<clipPath id="tile27"><path class="surface" style="--lag:-43.83371s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
+<clipPath id="tile28"><path class="surface" style="--lag:-43.65038s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
+<clipPath id="tile29"><path class="surface" style="--lag:-43.94324s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
+<clipPath id="tile30"><path class="surface" style="--lag:-43.83632s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
+<clipPath id="tile31"><path class="surface" style="--lag:-43.79447s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
+<clipPath id="tile32"><path class="surface" style="--lag:-43.79151s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
+<clipPath id="tile33"><path class="surface" style="--lag:-43.57389s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
+<clipPath id="tile34"><path class="surface" style="--lag:-43.80504s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
+<clipPath id="tile35"><path class="surface" style="--lag:-43.74814s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
+<clipPath id="tile36"><path class="surface" style="--lag:-43.74672s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
 </defs>
 <style>.day[fill="#151b23"]{fill:#c3ced5;fill-opacity:.078;stroke:#c3ced5;stroke-width:.6;stroke-opacity:.05}text{font:14px monospace;fill:#c3d2c9}
 
@@ -354,7 +354,7 @@
 <g transform="translate(1045 93)" style="--delay:-9.406s;--speed:14.6666667s;--period:4.4s;--rest:123px"><g class="fall"><g class="tumble"><use href="#petal" transform="scale(0.69)"/></g></g></g>
 <g transform="translate(1068 93)" style="--delay:-5.618s;--speed:14.6666667s;--period:5.5s;--rest:87px"><g class="fall"><g class="tumble"><use href="#petal" transform="scale(0.59)"/></g></g></g>
 <use href="#fir" x="36" y="15" fill="#ffbe54"/>
-<text x="65" y="39" style="font:bold 23px monospace;fill:#ffda91">EXPLORATION MAP</text><text x="1095" y="37" text-anchor="end">231 contributions / 37 active days / last year</text><text x="59" y="74" style="fill:#d5f2a6">Dec</text>
+<text x="65" y="39" style="font:bold 23px monospace;fill:#ffda91">EXPLORATION MAP</text><text x="1095" y="37" text-anchor="end">236 contributions / 37 active days / last year</text><text x="59" y="74" style="fill:#d5f2a6">Dec</text>
 <rect class="day" data-date="2025-12-14" x="59" y="86" width="15" height="15" rx="3" fill="#151b23"/>
 <rect class="day" data-date="2025-12-15" x="59" y="105" width="15" height="15" rx="3" fill="#151b23"/>
 <rect class="day" data-date="2025-12-16" x="59" y="124" width="15" height="15" rx="3" fill="#151b23"/>
@@ -784,65 +784,66 @@
 <rect x="0" y="-2" width="15" height="19" fill="#d8ef78"/><g transform="translate(-990 -181)"><rect class="day" data-date="2026-11-27" x="990" y="181" width="15" height="15" rx="3" fill="#d8ef78"/></g>
 <g class="veins"><use href="#blossom" transform="translate(0 0)"/></g>
 <g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
-<g class="blade" transform="translate(990 200)" clip-path="url(#tile23)" style="--lag:-43.77933s;--deep:#789e37;--lit:#b9df6a;--edge:#d2ee83;--rib:#f5ffb4">
-<rect x="0" y="-2" width="15" height="19" fill="#a7cd51"/><g transform="translate(-990 -200)"><rect class="day" data-date="2026-11-28" x="990" y="200" width="15" height="15" rx="3" fill="#a7cd51"/></g>
+<g class="blade" transform="translate(990 200)" clip-path="url(#tile23)" style="--lag:-43.77933s;--deep:#9fb949;--lit:#e3f78d;--edge:#effbb2;--rib:#ffffd2">
+<rect x="0" y="-2" width="15" height="19" fill="#d8ef78"/><g transform="translate(-990 -200)"><rect class="day" data-date="2026-11-28" x="990" y="200" width="15" height="15" rx="3" fill="#d8ef78"/></g>
 <g class="veins"><use href="#blossom" transform="translate(0 0)"/></g>
 <g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
 <text x="1009" y="74" style="fill:#d5f2a6">Dec</text>
-<g class="blade" transform="translate(1009 86)" clip-path="url(#tile24)" style="--lag:-44.05388s;--deep:#33552a;--lit:#689438;--edge:#93b955;--rib:#b1d665">
-<rect x="0" y="-2" width="15" height="19" fill="#518332"/><g transform="translate(-1009 -86)"><rect class="day" data-date="2026-11-29" x="1009" y="86" width="15" height="15" rx="3" fill="#518332"/></g>
-<g class="veins"><use href="#blossom" transform="translate(15 0) scale(-1 1)"/></g>
-<g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
-<g class="blade" transform="translate(1009 105)" clip-path="url(#tile25)" style="--lag:-43.97132s;--deep:#789e37;--lit:#b9df6a;--edge:#d2ee83;--rib:#f5ffb4">
+<rect class="day" data-date="2026-11-29" x="1009" y="86" width="15" height="15" rx="3" fill="#151b23"/>
+<g class="blade" transform="translate(1009 105)" clip-path="url(#tile24)" style="--lag:-43.97132s;--deep:#789e37;--lit:#b9df6a;--edge:#d2ee83;--rib:#f5ffb4">
 <rect x="0" y="-2" width="15" height="19" fill="#a7cd51"/><g transform="translate(-1009 -105)"><rect class="day" data-date="2026-11-30" x="1009" y="105" width="15" height="15" rx="3" fill="#a7cd51"/></g>
 <g class="veins"><use href="#blossom" transform="translate(0 0)"/></g>
 <g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
-<g class="blade" transform="translate(1009 124)" clip-path="url(#tile26)" style="--lag:-43.87020s;--deep:#587d2d;--lit:#92b649;--edge:#b6d761;--rib:#d6e982">
+<g class="blade" transform="translate(1009 124)" clip-path="url(#tile25)" style="--lag:-43.87020s;--deep:#587d2d;--lit:#92b649;--edge:#b6d761;--rib:#d6e982">
 <rect x="0" y="-2" width="15" height="19" fill="#7da33a"/><g transform="translate(-1009 -124)"><rect class="day" data-date="2026-12-01" x="1009" y="124" width="15" height="15" rx="3" fill="#7da33a"/></g>
 <g class="veins"><use href="#blossom" transform="translate(0 0)"/></g>
 <g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
-<g class="blade" transform="translate(1009 143)" clip-path="url(#tile27)" style="--lag:-43.84235s;--deep:#789e37;--lit:#b9df6a;--edge:#d2ee83;--rib:#f5ffb4">
+<g class="blade" transform="translate(1009 143)" clip-path="url(#tile26)" style="--lag:-43.84235s;--deep:#789e37;--lit:#b9df6a;--edge:#d2ee83;--rib:#f5ffb4">
 <rect x="0" y="-2" width="15" height="19" fill="#a7cd51"/><g transform="translate(-1009 -143)"><rect class="day" data-date="2026-12-02" x="1009" y="143" width="15" height="15" rx="3" fill="#a7cd51"/></g>
 <g class="veins"><use href="#blossom" transform="translate(15 0) scale(-1 1)"/></g>
 <g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
-<g class="blade" transform="translate(1009 162)" clip-path="url(#tile28)" style="--lag:-43.83371s;--deep:#33552a;--lit:#689438;--edge:#93b955;--rib:#b1d665">
+<g class="blade" transform="translate(1009 162)" clip-path="url(#tile27)" style="--lag:-43.83371s;--deep:#33552a;--lit:#689438;--edge:#93b955;--rib:#b1d665">
 <rect x="0" y="-2" width="15" height="19" fill="#518332"/><g transform="translate(-1009 -162)"><rect class="day" data-date="2026-12-03" x="1009" y="162" width="15" height="15" rx="3" fill="#518332"/></g>
 <g class="veins"><use href="#blossom" transform="translate(0 0)"/></g>
 <g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
 <rect class="day" data-date="2026-12-04" x="1009" y="181" width="15" height="15" rx="3" fill="#151b23"/>
-<g class="blade" transform="translate(1009 200)" clip-path="url(#tile29)" style="--lag:-43.65038s;--deep:#33552a;--lit:#689438;--edge:#93b955;--rib:#b1d665">
+<g class="blade" transform="translate(1009 200)" clip-path="url(#tile28)" style="--lag:-43.65038s;--deep:#33552a;--lit:#689438;--edge:#93b955;--rib:#b1d665">
 <rect x="0" y="-2" width="15" height="19" fill="#518332"/><g transform="translate(-1009 -200)"><rect class="day" data-date="2026-12-05" x="1009" y="200" width="15" height="15" rx="3" fill="#518332"/></g>
 <g class="veins"><use href="#blossom" transform="translate(0 0)"/></g>
 <g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
-<g class="blade" transform="translate(1028 86)" clip-path="url(#tile30)" style="--lag:-43.94324s;--deep:#33552a;--lit:#689438;--edge:#93b955;--rib:#b1d665">
+<g class="blade" transform="translate(1028 86)" clip-path="url(#tile29)" style="--lag:-43.94324s;--deep:#33552a;--lit:#689438;--edge:#93b955;--rib:#b1d665">
 <rect x="0" y="-2" width="15" height="19" fill="#518332"/><g transform="translate(-1028 -86)"><rect class="day" data-date="2026-12-06" x="1028" y="86" width="15" height="15" rx="3" fill="#518332"/></g>
 <g class="veins"><use href="#blossom" transform="translate(0 0)"/></g>
 <g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
-<g class="blade" transform="translate(1028 105)" clip-path="url(#tile31)" style="--lag:-43.83632s;--deep:#33552a;--lit:#689438;--edge:#93b955;--rib:#b1d665">
+<g class="blade" transform="translate(1028 105)" clip-path="url(#tile30)" style="--lag:-43.83632s;--deep:#33552a;--lit:#689438;--edge:#93b955;--rib:#b1d665">
 <rect x="0" y="-2" width="15" height="19" fill="#518332"/><g transform="translate(-1028 -105)"><rect class="day" data-date="2026-12-07" x="1028" y="105" width="15" height="15" rx="3" fill="#518332"/></g>
 <g class="veins"><use href="#blossom" transform="translate(15 0) scale(-1 1)"/></g>
 <g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
-<g class="blade" transform="translate(1028 124)" clip-path="url(#tile32)" style="--lag:-43.79447s;--deep:#587d2d;--lit:#92b649;--edge:#b6d761;--rib:#d6e982">
+<g class="blade" transform="translate(1028 124)" clip-path="url(#tile31)" style="--lag:-43.79447s;--deep:#587d2d;--lit:#92b649;--edge:#b6d761;--rib:#d6e982">
 <rect x="0" y="-2" width="15" height="19" fill="#7da33a"/><g transform="translate(-1028 -124)"><rect class="day" data-date="2026-12-08" x="1028" y="124" width="15" height="15" rx="3" fill="#7da33a"/></g>
 <g class="veins"><use href="#blossom" transform="translate(0 0)"/></g>
 <g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
-<g class="blade" transform="translate(1028 143)" clip-path="url(#tile33)" style="--lag:-43.79151s;--deep:#33552a;--lit:#689438;--edge:#93b955;--rib:#b1d665">
+<g class="blade" transform="translate(1028 143)" clip-path="url(#tile32)" style="--lag:-43.79151s;--deep:#33552a;--lit:#689438;--edge:#93b955;--rib:#b1d665">
 <rect x="0" y="-2" width="15" height="19" fill="#518332"/><g transform="translate(-1028 -143)"><rect class="day" data-date="2026-12-09" x="1028" y="143" width="15" height="15" rx="3" fill="#518332"/></g>
 <g class="veins"><use href="#blossom" transform="translate(0 0)"/></g>
 <g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
 <rect class="day" data-date="2026-12-10" x="1028" y="162" width="15" height="15" rx="3" fill="#151b23"/>
 <rect class="day" data-date="2026-12-11" x="1028" y="181" width="15" height="15" rx="3" fill="#151b23"/>
-<g class="blade" transform="translate(1028 200)" clip-path="url(#tile34)" style="--lag:-43.57389s;--deep:#33552a;--lit:#689438;--edge:#93b955;--rib:#b1d665">
+<g class="blade" transform="translate(1028 200)" clip-path="url(#tile33)" style="--lag:-43.57389s;--deep:#33552a;--lit:#689438;--edge:#93b955;--rib:#b1d665">
 <rect x="0" y="-2" width="15" height="19" fill="#518332"/><g transform="translate(-1028 -200)"><rect class="day" data-date="2026-12-12" x="1028" y="200" width="15" height="15" rx="3" fill="#518332"/></g>
 <g class="veins"><use href="#blossom" transform="translate(15 0) scale(-1 1)"/></g>
 <g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
-<g class="blade" transform="translate(1047 86)" clip-path="url(#tile35)" style="--lag:-43.80504s;--deep:#33552a;--lit:#689438;--edge:#93b955;--rib:#b1d665">
+<g class="blade" transform="translate(1047 86)" clip-path="url(#tile34)" style="--lag:-43.80504s;--deep:#33552a;--lit:#689438;--edge:#93b955;--rib:#b1d665">
 <rect x="0" y="-2" width="15" height="19" fill="#518332"/><g transform="translate(-1047 -86)"><rect class="day" data-date="2026-12-13" x="1047" y="86" width="15" height="15" rx="3" fill="#518332"/></g>
 <g class="veins"><use href="#blossom" transform="translate(15 0) scale(-1 1)"/></g>
 <g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
-<g class="blade" transform="translate(1047 105)" clip-path="url(#tile36)" style="--lag:-43.74814s;--deep:#587d2d;--lit:#92b649;--edge:#b6d761;--rib:#d6e982">
+<g class="blade" transform="translate(1047 105)" clip-path="url(#tile35)" style="--lag:-43.74814s;--deep:#587d2d;--lit:#92b649;--edge:#b6d761;--rib:#d6e982">
 <rect x="0" y="-2" width="15" height="19" fill="#7da33a"/><g transform="translate(-1047 -105)"><rect class="day" data-date="2026-12-14" x="1047" y="105" width="15" height="15" rx="3" fill="#7da33a"/></g>
 <g class="veins"><use href="#blossom" transform="translate(0 0)"/></g>
+<g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
+<g class="blade" transform="translate(1047 124)" clip-path="url(#tile36)" style="--lag:-43.74672s;--deep:#33552a;--lit:#689438;--edge:#93b955;--rib:#b1d665">
+<rect x="0" y="-2" width="15" height="19" fill="#518332"/><g transform="translate(-1047 -124)"><rect class="day" data-date="2026-12-15" x="1047" y="124" width="15" height="15" rx="3" fill="#518332"/></g>
+<g class="veins"><use href="#blossom" transform="translate(15 0) scale(-1 1)"/></g>
 <g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
 <text x="19" y="118">Mon</text>
 <text x="19" y="156">Wed</text>
