@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="324" viewBox="0 0 1120 324" role="img" aria-label="Exploration map, 247 contributions on 40 days">
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="324" viewBox="0 0 1120 324" role="img" aria-label="Exploration map, 250 contributions on 41 days">
 <defs><radialGradient id="light"><stop stop-color="#ffac24" stop-opacity=".6"/><stop offset="1" stop-color="#ff9322" stop-opacity="0"/></radialGradient>
 <path id="fir" d="M0 0h4v6h4v6h4v4H8v4h6v5h4v5h-32v-5h4v-5h6v-4h-4v-4h4V6h4Z"/>
 <!-- 15px grain, side veins, ridge and dappled edges -->
@@ -88,6 +88,7 @@
 <clipPath id="tile37"><path class="surface" style="--lag:-43.61667s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
 <clipPath id="tile38"><path class="surface" style="--lag:-43.57389s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
 <clipPath id="tile39"><path class="surface" style="--lag:-43.80504s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
+<clipPath id="tile40"><path class="surface" style="--lag:-43.74814s" d="M2 0H13V1H14V2H15V13H14V14H13V15H2V14H1V13H0V2H1V1H2Z"/></clipPath>
 </defs>
 <style>.day[fill="#151b23"]{fill:#c3ced5;fill-opacity:.078;stroke:#c3ced5;stroke-width:.6;stroke-opacity:.05}text{font:14px monospace;fill:#c3d2c9}
 
@@ -381,7 +382,7 @@
 <g transform="translate(1053 223)" style="--delay:-2.868s;--speed:8.8s;--period:5.5s;--rest:7px"><g class="fly"><g class="sparkle"><use href="#ember" transform="scale(0.52)"/></g></g></g>
 <g transform="translate(1071 269)" style="--delay:-8.029s;--speed:8.8s;--period:3.6666667s;--rest:155px"><g class="fly"><g class="sparkle"><use href="#ember" transform="scale(0.97)"/></g></g></g>
 <use href="#fir" x="36" y="15" fill="#ffbe54"/>
-<text x="65" y="39" style="font:bold 23px monospace;fill:#ffda91">EXPLORATION MAP</text><text x="1095" y="37" text-anchor="end">247 contributions / 40 active days / last year</text><text x="59" y="74" style="fill:#8bf4a2">Dec</text>
+<text x="65" y="39" style="font:bold 23px monospace;fill:#ffda91">EXPLORATION MAP</text><text x="1095" y="37" text-anchor="end">250 contributions / 41 active days / last year</text><text x="59" y="74" style="fill:#8bf4a2">Dec</text>
 <rect class="day" data-date="2025-12-21" x="59" y="86" width="15" height="15" rx="3" fill="#151b23"/>
 <rect class="day" data-date="2025-12-22" x="59" y="105" width="15" height="15" rx="3" fill="#151b23"/>
 <rect class="day" data-date="2025-12-23" x="59" y="124" width="15" height="15" rx="3" fill="#151b23"/>
@@ -877,6 +878,10 @@
 <g class="blade" transform="translate(1047 86)" clip-path="url(#tile39)" style="--lag:-43.80504s;--deep:#045227;--lit:#0f9e40;--edge:#22b951;--rib:#52d971">
 <rect x="0" y="-2" width="15" height="19" fill="#0a8036"/><g transform="translate(-1047 -86)"><rect class="day" data-date="2026-12-20" x="1047" y="86" width="15" height="15" rx="3" fill="#0a8036"/></g>
 <g class="veins"><use href="#grain0" transform="translate(15 0) scale(-1 1)"/></g>
+<g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
+<g class="blade" transform="translate(1047 105)" clip-path="url(#tile40)" style="--lag:-43.74814s;--deep:#045227;--lit:#0f9e40;--edge:#22b951;--rib:#52d971">
+<rect x="0" y="-2" width="15" height="19" fill="#0a8036"/><g transform="translate(-1047 -105)"><rect class="day" data-date="2026-12-21" x="1047" y="105" width="15" height="15" rx="3" fill="#0a8036"/></g>
+<g class="veins"><use href="#grain1" transform="translate(0 0)"/></g>
 <g class="tension"><g class="sheen"><use href="#gust"/></g></g></g>
 <text x="19" y="118">Mon</text>
 <text x="19" y="156">Wed</text>
